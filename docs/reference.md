@@ -647,7 +647,7 @@ Adds a BillboardGui with text above a part.
 |-----------|------|---------|-------------|
 | `attr_text` | string | "" | Text to display |
 | `attr_text_color` | Color3 | white | Text color |
-| `attr_text_size` | number | 24 | Text size |
+| `attr_text_size` | number | 24 | Text height in phone px seen from 30 studs (box 200 x 50 px there). The billboard is sized in studs: the text shrinks with distance and stops growing nearer than 14 studs |
 | `attr_offset` | number | 3 | Offset above the part |
 | `attr_font` | Font | Gotham Bold | Text font |
 
